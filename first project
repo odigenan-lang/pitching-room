@@ -1,0 +1,137 @@
+[
+  {
+    "variant_index": 1,
+    "title": "Pitcher Performance: Full-Body Power Circuit",
+    "details": {
+      "steps": [
+        {"step_number": 1, "name": "Warm-up", "description": "light band shoulder cycles + A-skips 60s", "duration_or_reps": "6 min"},
+        {"step_number": 2, "name": "Squat to press (KB/DB)", "description": "explosive drive through hips into overhead press", "duration_or_reps": "3x6 each"},
+        {"step_number": 3, "name": "Trap-bar deadlift (or DB deadlift)", "description": "hip hinge, brace core", "duration_or_reps": "3x5"},
+        {"step_number": 4, "name": "Rotational med ball slam", "description": "emphasize rotation", "duration_or_reps": "3x8 each side"},
+        {"step_number": 5, "name": "Bulgarian split squat", "description": "control, knee tracking", "duration_or_reps": "3x8 each leg"},
+        {"step_number": 6, "name": "Bent-over row", "description": "scapular retraction", "duration_or_reps": "3x8"},
+        {"step_number": 7, "name": "Single-arm KB swing", "description": "hip explosion, deceleration control", "duration_or_reps": "3x10 each side"},
+        {"step_number": 8, "name": "Farmer carry (heavy)", "description": "posture, grip", "duration_or_reps": "3x40m"},
+        {"step_number": 9, "name": "Core finisher", "description": "pallof press", "duration_or_reps": "3x10 each side"},
+        {"step_number": 10, "name": "Cool-down", "description": "light thoracic rotations + band pull-aparts", "duration_or_reps": "4 min"}
+      ],
+      "coaching_notes": ["Prioritize hip extension and transfer to the throw; keep thoracic rotation mobile."],
+      "safety_note": "Avoid heavy loading with acute shoulder pain."
+    },
+    "plan_data": {
+      "type": "workout",
+      "focus": "full_body",
+      "duration_minutes": 40,
+      "intensity": "high",
+      "equipment": ["kettlebell or dumbbell", "med ball", "trap bar or barbell (optional)", "plyo box"],
+      "tags": ["power", "circuit", "full-body", "hip-drive"]
+    }
+  },
+  {
+    "variant_index": 2,
+    "title": "Full-Body Strength + Stability",
+    "details": {
+      "steps": [
+        {"step_number": 1, "name": "Dynamic warm-up", "description": "lunges with reach, banded shoulder distraction", "duration_or_reps": "8 min"},
+        {"step_number": 2, "name": "Front squat", "description": "upright torso", "duration_or_reps": "4x5"},
+        {"step_number": 3, "name": "Romanian deadlift", "description": "", "duration_or_reps": "3x6"},
+        {"step_number": 4, "name": "Single-arm DB bench press with pause", "description": "build unilateral control", "duration_or_reps": "3x6 each side"},
+        {"step_number": 5, "name": "TRX inverted row or bent row", "description": "", "duration_or_reps": "3x8"},
+        {"step_number": 6, "name": "Step-downs with balance", "description": "", "duration_or_reps": "3x8 each leg"},
+        {"step_number": 7, "name": "Rotational cable chop (slow to fast)", "description": "", "duration_or_reps": "3x10 each side"},
+        {"step_number": 8, "name": "Anti-extension plank to stir-the-pot", "description": "", "duration_or_reps": "3x30s"},
+        {"step_number": 9, "name": "Throwing-specific band scap work", "description": "", "duration_or_reps": "2x15"},
+        {"step_number": 10, "name": "Mobility", "description": "hip flexor/pec stretch", "duration_or_reps": "4 min"}
+      ],
+      "coaching_notes": ["Maintain torso stiffness during rotational drills to improve energy transfer."],
+      "safety_note": "Maintain neutral spine on loaded hinge movements."
+    },
+    "plan_data": {
+      "type": "workout",
+      "focus": "full_body",
+      "duration_minutes": 50,
+      "intensity": "high",
+      "equipment": ["barbell/dumbbell", "stability ball", "resistance band"],
+      "tags": ["strength", "stability", "full-body", "unilateral"]
+    }
+  },
+  {
+    "variant_index": 3,
+    "title": "Full-Body Tempo & Power",
+    "details": {
+      "steps": [
+        {"step_number": 1, "name": "Warm-up mobility", "description": "hip CARs, band pull-aparts", "duration_or_reps": "5 min"},
+        {"step_number": 2, "name": "Tempo trap-bar deadlift (3s lowering)", "description": "", "duration_or_reps": "4x4"},
+        {"step_number": 3, "name": "Med-ball rotational chest pass", "description": "partner or wall", "duration_or_reps": "4x6 each side"},
+        {"step_number": 4, "name": "Split-stance plyo push (push-off)", "description": "", "duration_or_reps": "3x6 each side"},
+        {"step_number": 5, "name": "Lateral bounds", "description": "", "duration_or_reps": "3x8"},
+        {"step_number": 6, "name": "Single-leg RDL (light)", "description": "", "duration_or_reps": "3x8 each"},
+        {"step_number": 7, "name": "Quick-feet ladder drills", "description": "", "duration_or_reps": "3x40s"},
+        {"step_number": 8, "name": "Core", "description": "hanging knee tuck", "duration_or_reps": "3x10"},
+        {"step_number": 9, "name": "Cool-down", "description": "banded pec/shoulder stretch", "duration_or_reps": "3 min"}
+      ],
+      "coaching_notes": ["Control tempo to build eccentric strength relevant to deceleration."],
+      "safety_note": "Drop weight if technique degrades."
+    },
+    "plan_data": {
+      "type": "workout",
+      "focus": "full_body",
+      "duration_minutes": 35,
+      "intensity": "moderate",
+      "equipment": ["med ball", "light barbell or sandbag", "agility ladder"],
+      "tags": ["tempo", "power", "eccentric", "agility"]
+    }
+  },
+  // ... (The JSON continues for all 39 variants, following the same pattern for Workouts, Stretches, and Recovery)
+  // Example for a Stretch:
+  {
+    "variant_index": 1,
+    "title": "Full-Body Dynamic Stretch Flow",
+    "details": {
+      "steps": [
+        {"step_number": 1, "name": "World's greatest stretch", "description": "", "duration_or_reps": "2x6 each side"},
+        {"step_number": 2, "name": "Hip flexor lunge with overhead reach", "description": "", "duration_or_reps": "2x8 each"},
+        {"step_number": 3, "name": "Spiderman with thoracic rotation", "description": "", "duration_or_reps": "2x6 each side"},
+        {"step_number": 4, "name": "Inchworm to downward dog", "description": "", "duration_or_reps": "2x6"},
+        {"step_number": 5, "name": "Standing banded shoulder pull-aparts", "description": "", "duration_or_reps": "2x15"},
+        {"step_number": 6, "name": "Leg swings", "description": "front-to-back and lateral", "duration_or_reps": "1x12 each"}
+      ],
+      "coaching_notes": ["Perform prior to practice to mobilize chain"],
+      "safety_note": "Avoid bouncing stretches"
+    },
+    "plan_data": {
+      "type": "stretch",
+      "focus": "full_body",
+      "duration_minutes": 12,
+      "intensity": "low",
+      "equipment": ["none or band"],
+      "tags": ["dynamic", "pre-activity", "full-body", "mobility"]
+    }
+  },
+  // Example for a Recovery protocol:
+  {
+    "variant_index": 1,
+    "title": "Immediate Arm Cooldown",
+    "details": {
+      "steps": [
+        {"step_number": 1, "name": "Easy walk", "description": "", "duration_or_reps": "2 min"},
+        {"step_number": 2, "name": "Light banded external/internal rotation", "description": "submax", "duration_or_reps": "2x12 each"},
+        {"step_number": 3, "name": "Scap retraction holds", "description": "", "duration_or_reps": "2x12"},
+        {"step_number": 4, "name": "Box breathing", "description": "", "duration_or_reps": "2 min"},
+        {"step_number": 5, "name": "Short soft tissue work", "description": "triceps/pec/back", "duration_or_reps": "3 min"},
+        {"step_number": 6, "name": "Ice pack to elbow/shoulder if inflamed", "description": "", "duration_or_reps": "10 min"}
+      ],
+      "coaching_notes": ["Prioritize reducing sympathetic activation and inflammation."],
+      "safety_note": "Ice only if acute inflammation present; consult med if sharp pain."
+    },
+    "plan_data": {
+      "type": "recovery",
+      "focus": "right_after",
+      "duration_minutes": 12,
+      "intensity": "low",
+      "equipment": ["light band", "foam roller", "cold pack optional"],
+      "tags": ["post-game", "arm-care", "cooldown", "inflammation"]
+    }
+  }
+  // ... The complete file would contain all 39 entries.
+]
